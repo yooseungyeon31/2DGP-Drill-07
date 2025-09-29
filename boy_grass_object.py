@@ -62,7 +62,7 @@ class Zombie:
         self.image.clip_draw(self.frame * frame_width, 0, frame_width, frame_height, self.x,
                              self.y, frame_width // 2, frame_height //2)
 
-#공 클래스
+#공 클래스 정의
 class Ball:
     def __init__(self):
         pass
