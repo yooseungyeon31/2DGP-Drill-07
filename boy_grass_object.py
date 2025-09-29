@@ -69,18 +69,15 @@ class Ball:
         self.image = load_image('ball41x41.png')
         self.x = random.randint(100,700)
         self.y = 599
+        self.frame = 0
+        pass
+    def draw(self):
+        self.image.draw(self.x,self.y)
         pass
 
 
-    def update(self):
-        self.frame = (self.frame + 1) % 10
-        self.x += 5
 
-    def draw(self):
-        frame_width = self.image.w // 10
-        frame_height = self.image.h
-        self.image.clip_draw(self.frame * frame_width, 0, frame_width, frame_height, self.x,
-                             self.y, frame_width // 2, frame_height //2)
+
 def reset_world():
     #클래스 먼저 정의
     global running
@@ -102,6 +99,9 @@ def reset_world():
 
     zombie = Zombie()
     world.append(zombie)
+
+    ball = Ball()
+    world.append(ball)
 
     
     pass
