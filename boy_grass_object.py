@@ -65,6 +65,8 @@ class Zombie:
 #공 클래스 정의
 class Ball:
     def __init__(self):
+        self.image = load_image('ball21x21.png')
+        self.image = load_image('ball41x41.png')
         pass
 
 
