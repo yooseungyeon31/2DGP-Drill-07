@@ -75,6 +75,12 @@ class Ball:
         self.image.draw(self.x,self.y)
         pass
 
+    def update(self):
+        self.y -=10
+        if self.y<70:
+            self.y = 70
+        pass
+
 
 
 
