@@ -71,16 +71,17 @@ class Ball:
              self.image = load_image('ball41x41.png')
         self.x = random.randint(100,700)
         self.y = 599
-        self.frame = 0
+        self.frame =0
         pass
     def draw(self):
         self.image.draw(self.x,self.y)
         pass
 
     def update(self):
-        self.y -=10
-        if self.y<70:
-            self.y = 70
+        self.y = random.randint(self.y-18,self.y-5)
+        if self.y<68:
+            self.y = 68
+
         pass
 
 
